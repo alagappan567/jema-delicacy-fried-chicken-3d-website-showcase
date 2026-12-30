@@ -18,7 +18,7 @@ A 3D website for a fried chicken restaurant. A waiter lifts a silver lid, you fi
 
 | File | What you get |
 |---|---|
-| 🖼️ **[screenshots](screenshots)** | Two pictures of the site |
+| 🖼️ **[screenshots](screenshots)** | Eight pictures, one for every section |
 | 🧩 **[prompts.md](prompts.md)** | 11 prompts with the idea behind each part |
 | ⚙️ **[pseudocode.md](pseudocode.md)** | The logic part by part, written like code |
 | 📖 **[how-we-made.md](how-we-made.md)** | The short story behind the site |
@@ -53,11 +53,30 @@ A 3D website for a fried chicken restaurant. A waiter lifts a silver lid, you fi
 <img src="screenshots/02-plate.jpg" alt="A steel plate with a banana leaf, filled with chicken, prawns, momos and onions" width="100%">
 
 3. **Four ways we cook.** Oil, fire, steam and spice. The food stands in for a letter of each word. <sub>[prompt 5](prompts.md#5-four-ways-we-cook) · [logic 4](pseudocode.md#4-four-ways-to-cook)</sub>
+
+<img src="screenshots/03-four-ways.jpg" alt="The word FRIED in huge letters, with a crispy chicken leg in place of the I" width="100%">
+
 4. **The menu.** Brown butcher's paper that rolls on as you scroll. Every dish can be added from the page. <sub>[prompt 6](prompts.md#6-the-menu) · [logic 5](pseudocode.md#5-reading-the-menu)</sub>
+
+<img src="screenshots/04-menu.jpg" alt="Brown butcher's paper with seven fried dishes, their names and prices" width="100%">
+
 5. **Thread your own.** Six pieces on one skewer, over glowing coals. <sub>[prompt 7](prompts.md#7-thread-your-own) · [logic 6](pseudocode.md#6-threading-the-skewer)</sub>
+
+<img src="screenshots/05-skewer.jpg" alt="A full skewer with chicken, onion, chilli and tomato over glowing coals" width="100%">
+
 6. **The offers.** Five posters, each with its own platter on its own coloured table. <sub>[prompt 8](prompts.md#8-the-offers) · [logic 7](pseudocode.md#7-changing-the-offers)</sub>
+
+<img src="screenshots/06-offers.jpg" alt="An offer poster: a plate of masala prawns on a purple wooden table" width="100%">
+
 7. **Your order.** The hand is back with what you picked, and the lid comes down when you send it. It is a demo: nothing is really ordered or paid. <sub>[prompt 9](prompts.md#9-your-order) · [logic 8](pseudocode.md#8-serving-the-order)</sub>
-8. **On a phone.** The same waiter and the same plate, arranged again for a tall screen. <sub>[prompt 11](prompts.md#11-on-a-phone)</sub>
+
+<img src="screenshots/07-order.jpg" alt="The waiter's hand with the ordered dishes on the plate, next to the paper slip with the total" width="100%">
+
+8. **The footer.** It rises over the order. Three lids lift and show the hours, the phone number and the street. <sub>[prompt 10](prompts.md#10-the-footer) · [logic 8](pseudocode.md#8-serving-the-order)</sub>
+
+<img src="screenshots/08-footer.jpg" alt="The footer: three small plates with silver lids, with the hours, a phone number and a street" width="100%">
+
+9. **On a phone.** The same waiter and the same plate, arranged again for a tall screen. <sub>[prompt 11](prompts.md#11-on-a-phone)</sub>
 
 ---
 
